@@ -1,0 +1,17 @@
+﻿# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets / local config (si tu veux garder config local)
+# config.php
+
+# DB dumps
+*.sql
+
+# Vendor (si jamais tu ajoutes composer plus tard)
+vendor/
